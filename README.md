@@ -59,5 +59,5 @@ Run the following commands to reproduce the results:
 
 ```shell
 ### NTIRE 2026 SUGC-VR final test
-CUDA_VISIBLE_DEVICES=0 TORCH_CUDNN_SDPA_ENABLED=0 python VRDiT/inference_new.py --ckpt_dir=./ckpts --cogvideox_ckpt_path=./ckpts/CogVideoX1.5-5B --cogvlm2_ckpt_path=./ckpts/cogvlm2-llama3-caption --input_dir=data/input  --output_dir=data/output/vividvr --upscale=1 --textfix --num_temporal_process_frames 121 --gpu_rank 0 --gpu_num 4 --align_spatial
+CUDA_VISIBLE_DEVICES=0 TORCH_CUDNN_SDPA_ENABLED=0 python VRDiT/inference_new.py --ckpt_dir=./ckpts --cogvideox_ckpt_path=./ckpts/CogVideoX1.5-5B --cogvlm2_ckpt_path=./ckpts/cogvlm2-llama3-caption --input_dir=data/input  --output_dir=data/output/vividvr --upscale=1 --textfix --num_temporal_process_frames 121 --gpu_rank 0 --gpu_num 1 --align_spatial
 ```
